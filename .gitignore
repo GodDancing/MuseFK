@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Theos build artifacts
+.theos/
+packages/
+obj/
+dist/
+*.deb
+*.dylib
+*.o
+
+# Decrypted IPAs & local binaries
+*.ipa
+*.app/
+*.zip
+*.tar
+*.tar.gz
+*.tar.xz
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
